@@ -42,9 +42,9 @@
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "jaywcjlove/awesome-mac": {
-    "readmeHash": "ed6d9ce4fa716c0a5eb9c4f3fb3ebcc4276d10b1704dc8f76f084c487d9e44cb",
+    "readmeHash": "b6f573db70091a211151036df6b8e7d9c13df91ec02588855e8e423e167aad95",
     "status": "rejected",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "rtk-ai/rtk": {
@@ -72,9 +72,9 @@
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "ayghri/i-have-adhd": {
-    "readmeHash": "aca5cb129959e5cec920058215d6d76c31350b38c3d6f98c2563f3e7960147c8",
+    "readmeHash": "76c15a703dd1dac46ef3839d59590d8d622b618483d683ea77c209da2ded6dcb",
     "status": "rejected",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "usememos/memos": {
@@ -492,9 +492,9 @@
     "reason": "Error: Gemini API 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
   },
   "laoma528/awesome-zhuiju-free": {
-    "readmeHash": "b2342a4120dafb66b0ae12937a302b120bf5489d0cf7576904b094162aa26eaa",
+    "readmeHash": "60ce5a3cd81e703d3a9948078312a32a0436e235488ed67aa43175c0c576235b",
     "status": "rejected",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "codexu/note-gen": {
@@ -696,9 +696,9 @@
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "rocketride-org/rocketride-server": {
-    "readmeHash": "4f7d5256a9e00b06912e2c5174192097595474b9ff8613f0497064be8ee8a63e",
+    "readmeHash": "c95db6a670df849e05e48dc6601f6c69495ae5761e39760c2c8a5f7420746214",
     "status": "rejected",
-    "checkedAt": "2026-11-24",
+    "checkedAt": "2026-12-09",
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "JuneYaooo/rea-video": {
@@ -771,6 +771,12 @@
     "readmeHash": "e314159c9badb74327a060706b7e89c910cf57e74d3e0a4b6ecff83cd3e54b91",
     "status": "rejected",
     "checkedAt": "2026-12-08",
+    "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
+  },
+  "agentscope-ai/QwenPaw": {
+    "readmeHash": "fea9d411315ac7cece3a2da5023f65212dbc230a6651747684929e8429a37380",
+    "status": "rejected",
+    "checkedAt": "2026-12-09",
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   }
 }
