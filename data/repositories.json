@@ -124,15 +124,15 @@
     "githubUrl": "https://github.com/ollama/ollama",
     "homepageUrl": "https://ollama.com",
     "license": "MIT",
-    "stars": 189793,
-    "forks": 19499,
-    "lastPushedAt": "2026-12-10T04:16:02Z",
+    "stars": 189914,
+    "forks": 19523,
+    "lastPushedAt": "2026-12-11T04:59:38Z",
     "maintenanceStatus": "active",
     "sourceUrls": [
       "https://github.com/ollama/ollama",
       "https://github.com/ollama/ollama#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "localsend/localsend",
@@ -247,15 +247,15 @@
     "githubUrl": "https://github.com/localsend/localsend",
     "homepageUrl": "https://localsend.org",
     "license": "Apache-2.0",
-    "stars": 103125,
-    "forks": 6009,
-    "lastPushedAt": "2026-12-10T02:19:42Z",
+    "stars": 103299,
+    "forks": 6023,
+    "lastPushedAt": "2026-12-11T02:52:54Z",
     "maintenanceStatus": "active",
     "sourceUrls": [
       "https://github.com/localsend/localsend",
       "https://github.com/localsend/localsend#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "excalidraw/excalidraw",
@@ -330,15 +330,15 @@
     "githubUrl": "https://github.com/excalidraw/excalidraw",
     "homepageUrl": "https://excalidraw.com",
     "license": "MIT",
-    "stars": 137186,
-    "forks": 16548,
-    "lastPushedAt": "2026-12-09T22:55:25Z",
+    "stars": 137237,
+    "forks": 16558,
+    "lastPushedAt": "2026-12-10T21:27:16Z",
     "maintenanceStatus": "active",
     "sourceUrls": [
       "https://github.com/excalidraw/excalidraw",
       "https://github.com/excalidraw/excalidraw#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "obsproject/obs-studio",
@@ -463,15 +463,15 @@
     "githubUrl": "https://github.com/obsproject/obs-studio",
     "homepageUrl": "https://obsproject.com",
     "license": "GPL-2.0",
-    "stars": 80728,
-    "forks": 11549,
-    "lastPushedAt": "2026-12-10T06:16:25Z",
+    "stars": 80774,
+    "forks": 11557,
+    "lastPushedAt": "2026-12-11T00:49:34Z",
     "maintenanceStatus": "active",
     "sourceUrls": [
       "https://github.com/obsproject/obs-studio",
       "https://obsproject.com/kb/quick-start-guide"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "sharkdp/bat",
@@ -611,15 +611,15 @@
     "name": "bat",
     "githubUrl": "https://github.com/sharkdp/bat",
     "license": "Apache-2.0",
-    "stars": 61911,
-    "forks": 2307,
+    "stars": 61916,
+    "forks": 2311,
     "lastPushedAt": "2026-12-09T21:04:02Z",
     "maintenanceStatus": "active",
     "sourceUrls": [
       "https://github.com/sharkdp/bat",
       "https://github.com/sharkdp/bat/blob/master/README.md#installation"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "bitwarden/clients",
@@ -750,15 +750,15 @@
     "githubUrl": "https://github.com/bitwarden/clients",
     "homepageUrl": "https://bitwarden.com",
     "license": "NOASSERTION",
-    "stars": 14417,
-    "forks": 2303,
-    "lastPushedAt": "2026-12-10T07:32:32Z",
+    "stars": 14428,
+    "forks": 2308,
+    "lastPushedAt": "2026-12-11T08:56:57Z",
     "maintenanceStatus": "active",
     "sourceUrls": [
       "https://github.com/bitwarden/clients",
       "https://bitwarden.com/help/getting-started-webvault/"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "hoppscotch/hoppscotch",
@@ -839,7 +839,7 @@
     "githubUrl": "https://github.com/hoppscotch/hoppscotch",
     "homepageUrl": "https://hoppscotch.io",
     "license": "MIT",
-    "stars": 81086,
+    "stars": 81089,
     "forks": 6302,
     "lastPushedAt": "2026-11-30T11:15:26Z",
     "maintenanceStatus": "active",
@@ -847,7 +847,7 @@
       "https://github.com/hoppscotch/hoppscotch",
       "https://github.com/hoppscotch/hoppscotch#usage"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "drawdb-io/drawdb",
@@ -927,15 +927,15 @@
     "githubUrl": "https://github.com/drawdb-io/drawdb",
     "homepageUrl": "https://drawdb.app",
     "license": "AGPL-3.0",
-    "stars": 40506,
-    "forks": 3398,
+    "stars": 40507,
+    "forks": 3397,
     "lastPushedAt": "2026-12-09T17:50:24Z",
     "maintenanceStatus": "active",
     "sourceUrls": [
       "https://github.com/drawdb-io/drawdb",
       "https://github.com/drawdb-io/drawdb#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "mifi/lossless-cut",
@@ -1061,7 +1061,7 @@
     "githubUrl": "https://github.com/mifi/lossless-cut",
     "homepageUrl": "https://losslesscut.app/",
     "license": "GPL-2.0",
-    "stars": 46906,
+    "stars": 46940,
     "forks": 2426,
     "lastPushedAt": "2026-12-09T15:07:02Z",
     "maintenanceStatus": "active",
@@ -1069,7 +1069,7 @@
       "https://github.com/mifi/lossless-cut",
       "https://github.com/mifi/lossless-cut/blob/master/docs/installation.md"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "Stirling-Tools/Stirling-PDF",
@@ -1215,15 +1215,15 @@
     "githubUrl": "https://github.com/Stirling-Tools/Stirling-PDF",
     "homepageUrl": "https://stirling.com",
     "license": "NOASSERTION",
-    "stars": 98536,
-    "forks": 9371,
-    "lastPushedAt": "2026-12-10T05:15:45Z",
+    "stars": 98616,
+    "forks": 9376,
+    "lastPushedAt": "2026-12-11T09:07:11Z",
     "maintenanceStatus": "active",
     "sourceUrls": [
       "https://github.com/Stirling-Tools/Stirling-PDF",
       "https://github.com/Stirling-Tools/Stirling-PDF#quick-start"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "louislam/uptime-kuma",
@@ -1366,15 +1366,15 @@
     "githubUrl": "https://github.com/louislam/uptime-kuma",
     "homepageUrl": "https://uptime.kuma.pet",
     "license": "MIT",
-    "stars": 95392,
-    "forks": 8937,
-    "lastPushedAt": "2026-12-10T00:05:25Z",
+    "stars": 95409,
+    "forks": 8938,
+    "lastPushedAt": "2026-12-11T01:15:43Z",
     "maintenanceStatus": "active",
     "sourceUrls": [
       "https://github.com/louislam/uptime-kuma",
       "https://github.com/louislam/uptime-kuma#how-to-install"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "freeCodeCamp/freeCodeCamp",
@@ -1455,15 +1455,15 @@
     "name": "freeCodeCamp",
     "githubUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
     "license": "BSD-3-Clause",
-    "stars": 460126,
-    "forks": 47403,
-    "lastPushedAt": "2026-12-09T22:54:29Z",
+    "stars": 460172,
+    "forks": 47413,
+    "lastPushedAt": "2026-12-10T16:51:44Z",
     "maintenanceStatus": "active",
     "sourceUrls": [
       "https://github.com/freeCodeCamp/freeCodeCamp",
       "https://www.freecodecamp.org/learn"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "AppFlowy-IO/AppFlowy",
@@ -1565,9 +1565,9 @@
     "githubUrl": "https://github.com/AppFlowy-IO/AppFlowy",
     "homepageUrl": "https://appflowy.com",
     "license": "AGPL-3.0",
-    "stars": 80203,
+    "stars": 80255,
     "forks": 6461,
-    "lastPushedAt": "2026-12-07T04:06:47Z",
+    "lastPushedAt": "2026-12-11T08:25:22Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -1575,7 +1575,7 @@
       "https://github.com/AppFlowy-IO/AppFlowy",
       "https://github.com/AppFlowy-IO/AppFlowy#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "penpot/penpot",
@@ -1649,9 +1649,9 @@
     "githubUrl": "https://github.com/penpot/penpot",
     "homepageUrl": "https://penpot.app",
     "license": "MPL-2.0",
-    "stars": 63353,
-    "forks": 4553,
-    "lastPushedAt": "2026-12-10T06:12:03Z",
+    "stars": 63398,
+    "forks": 4555,
+    "lastPushedAt": "2026-12-11T08:21:37Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -1659,7 +1659,7 @@
       "https://github.com/penpot/penpot",
       "https://github.com/penpot/penpot#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "laurent22/joplin",
@@ -1783,9 +1783,9 @@
     "githubUrl": "https://github.com/laurent22/joplin",
     "homepageUrl": "https://joplinapp.org",
     "license": "NOASSERTION",
-    "stars": 57539,
-    "forks": 6517,
-    "lastPushedAt": "2026-12-10T01:53:36Z",
+    "stars": 57554,
+    "forks": 6519,
+    "lastPushedAt": "2026-12-11T09:04:35Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -1793,7 +1793,7 @@
       "https://github.com/laurent22/joplin",
       "https://github.com/laurent22/joplin#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "dbeaver/dbeaver",
@@ -1917,9 +1917,9 @@
     "githubUrl": "https://github.com/dbeaver/dbeaver",
     "homepageUrl": "https://dbeaver.io",
     "license": "Apache-2.0",
-    "stars": 52664,
-    "forks": 4486,
-    "lastPushedAt": "2026-12-10T07:18:54Z",
+    "stars": 52672,
+    "forks": 4490,
+    "lastPushedAt": "2026-12-11T08:51:16Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -1927,7 +1927,7 @@
       "https://github.com/dbeaver/dbeaver",
       "https://github.com/dbeaver/dbeaver#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "beekeeper-studio/beekeeper-studio",
@@ -2051,9 +2051,9 @@
     "githubUrl": "https://github.com/beekeeper-studio/beekeeper-studio",
     "homepageUrl": "https://www.beekeeperstudio.io",
     "license": "NOASSERTION",
-    "stars": 23975,
-    "forks": 1703,
-    "lastPushedAt": "2026-12-10T03:12:14Z",
+    "stars": 23979,
+    "forks": 1705,
+    "lastPushedAt": "2026-12-11T08:43:49Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -2061,7 +2061,7 @@
       "https://github.com/beekeeper-studio/beekeeper-studio",
       "https://github.com/beekeeper-studio/beekeeper-studio#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "usebruno/bruno",
@@ -2185,9 +2185,9 @@
     "githubUrl": "https://github.com/usebruno/bruno",
     "homepageUrl": "https://www.usebruno.com/",
     "license": "MIT",
-    "stars": 48818,
-    "forks": 3243,
-    "lastPushedAt": "2026-12-10T05:55:36Z",
+    "stars": 48839,
+    "forks": 3247,
+    "lastPushedAt": "2026-12-11T09:08:38Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -2195,7 +2195,7 @@
       "https://github.com/usebruno/bruno",
       "https://github.com/usebruno/bruno#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "microsoft/vscode",
@@ -2319,9 +2319,9 @@
     "name": "vscode",
     "githubUrl": "https://github.com/microsoft/vscode",
     "license": "MIT",
-    "stars": 195570,
-    "forks": 44564,
-    "lastPushedAt": "2026-12-10T07:32:31Z",
+    "stars": 195601,
+    "forks": 45268,
+    "lastPushedAt": "2026-12-11T09:07:47Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -2329,7 +2329,7 @@
       "https://github.com/microsoft/vscode",
       "https://code.visualstudio.com/docs/setup/setup-overview"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "notepad-plus-plus/notepad-plus-plus",
@@ -2409,9 +2409,9 @@
     "githubUrl": "https://github.com/notepad-plus-plus/notepad-plus-plus",
     "homepageUrl": "https://notepad-plus-plus.org/",
     "license": "NOASSERTION",
-    "stars": 30108,
-    "forks": 5471,
-    "lastPushedAt": "2026-12-10T04:31:29Z",
+    "stars": 30120,
+    "forks": 5473,
+    "lastPushedAt": "2026-12-11T05:54:33Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -2419,7 +2419,7 @@
       "https://github.com/notepad-plus-plus/notepad-plus-plus",
       "https://github.com/notepad-plus-plus/notepad-plus-plus#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "keepassxreboot/keepassxc",
@@ -2543,8 +2543,8 @@
     "githubUrl": "https://github.com/keepassxreboot/keepassxc",
     "homepageUrl": "https://keepassxc.org/",
     "license": "NOASSERTION",
-    "stars": 30504,
-    "forks": 2130,
+    "stars": 30519,
+    "forks": 2134,
     "lastPushedAt": "2026-12-09T18:20:50Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -2553,7 +2553,7 @@
       "https://github.com/keepassxreboot/keepassxc",
       "https://github.com/keepassxreboot/keepassxc#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "syncthing/syncthing",
@@ -2677,9 +2677,9 @@
     "githubUrl": "https://github.com/syncthing/syncthing",
     "homepageUrl": "https://syncthing.net/",
     "license": "MPL-2.0",
-    "stars": 91596,
-    "forks": 5664,
-    "lastPushedAt": "2026-12-09T10:17:50Z",
+    "stars": 91640,
+    "forks": 5665,
+    "lastPushedAt": "2026-12-11T08:46:00Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -2687,7 +2687,7 @@
       "https://github.com/syncthing/syncthing",
       "https://github.com/syncthing/syncthing#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "nextcloud/desktop",
@@ -2811,9 +2811,9 @@
     "githubUrl": "https://github.com/nextcloud/desktop",
     "homepageUrl": "https://nextcloud.com/install/#install-clients",
     "license": "GPL-2.0",
-    "stars": 3994,
-    "forks": 1098,
-    "lastPushedAt": "2026-12-10T04:36:03Z",
+    "stars": 3997,
+    "forks": 1099,
+    "lastPushedAt": "2026-12-11T09:03:58Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -2821,7 +2821,7 @@
       "https://github.com/nextcloud/desktop",
       "https://github.com/nextcloud/desktop#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "KDE/krita",
@@ -2945,9 +2945,9 @@
     "githubUrl": "https://github.com/KDE/krita",
     "homepageUrl": "https://invent.kde.org/graphics/krita",
     "license": "GPL-3.0",
-    "stars": 10922,
-    "forks": 949,
-    "lastPushedAt": "2026-12-10T02:07:25Z",
+    "stars": 10931,
+    "forks": 950,
+    "lastPushedAt": "2026-12-11T02:15:06Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -2955,7 +2955,7 @@
       "https://github.com/KDE/krita",
       "https://github.com/KDE/krita#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "audacity/audacity",
@@ -3079,9 +3079,9 @@
     "owner": "audacity",
     "name": "audacity",
     "githubUrl": "https://github.com/audacity/audacity",
-    "stars": 19304,
-    "forks": 2781,
-    "lastPushedAt": "2026-12-10T06:42:00Z",
+    "stars": 19310,
+    "forks": 2782,
+    "lastPushedAt": "2026-12-11T09:12:04Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -3089,7 +3089,7 @@
       "https://github.com/audacity/audacity",
       "https://support.audacityteam.org/basics/downloading-and-installing-audacity"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "HandBrake/HandBrake",
@@ -3213,9 +3213,9 @@
     "githubUrl": "https://github.com/HandBrake/HandBrake",
     "homepageUrl": "https://handbrake.fr",
     "license": "NOASSERTION",
-    "stars": 25316,
-    "forks": 1781,
-    "lastPushedAt": "2026-12-10T07:27:26Z",
+    "stars": 25333,
+    "forks": 1784,
+    "lastPushedAt": "2026-12-10T20:35:14Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -3223,7 +3223,7 @@
       "https://github.com/HandBrake/HandBrake",
       "https://github.com/HandBrake/HandBrake#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "ShareX/ShareX",
@@ -3303,8 +3303,8 @@
     "githubUrl": "https://github.com/ShareX/ShareX",
     "homepageUrl": "https://getsharex.com",
     "license": "GPL-3.0",
-    "stars": 42022,
-    "forks": 4157,
+    "stars": 42090,
+    "forks": 4158,
     "lastPushedAt": "2026-12-01T12:54:22Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -3313,7 +3313,7 @@
       "https://github.com/ShareX/ShareX",
       "https://github.com/ShareX/ShareX#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "flameshot-org/flameshot",
@@ -3437,8 +3437,8 @@
     "githubUrl": "https://github.com/flameshot-org/flameshot",
     "homepageUrl": "https://flameshot.org",
     "license": "GPL-3.0",
-    "stars": 31857,
-    "forks": 2166,
+    "stars": 31877,
+    "forks": 2168,
     "lastPushedAt": "2026-12-07T05:09:56Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -3447,7 +3447,7 @@
       "https://github.com/flameshot-org/flameshot",
       "https://github.com/flameshot-org/flameshot#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "inkscape/inkscape",
@@ -3570,7 +3570,7 @@
     "name": "inkscape",
     "githubUrl": "https://github.com/inkscape/inkscape",
     "homepageUrl": "http://www.inkscape.org/",
-    "stars": 4191,
+    "stars": 4192,
     "forks": 327,
     "lastPushedAt": "2022-03-03T20:52:00Z",
     "maintenanceStatus": "caution",
@@ -3580,7 +3580,7 @@
       "https://github.com/inkscape/inkscape",
       "https://github.com/inkscape/inkscape#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "KDE/kdenlive",
@@ -3704,9 +3704,9 @@
     "githubUrl": "https://github.com/KDE/kdenlive",
     "homepageUrl": "https://invent.kde.org/multimedia/kdenlive",
     "license": "GPL-3.0",
-    "stars": 6285,
-    "forks": 605,
-    "lastPushedAt": "2026-12-10T03:46:54Z",
+    "stars": 6290,
+    "forks": 606,
+    "lastPushedAt": "2026-12-11T08:48:40Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -3714,7 +3714,7 @@
       "https://github.com/KDE/kdenlive",
       "https://github.com/KDE/kdenlive#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "standardnotes/app",
@@ -3839,7 +3839,7 @@
     "homepageUrl": "https://standardnotes.com",
     "license": "AGPL-3.0",
     "stars": 6756,
-    "forks": 578,
+    "forks": 579,
     "lastPushedAt": "2026-12-05T04:16:42Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -3848,7 +3848,7 @@
       "https://github.com/standardnotes/app",
       "https://github.com/standardnotes/app#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "cryptomator/cryptomator",
@@ -3972,9 +3972,9 @@
     "githubUrl": "https://github.com/cryptomator/cryptomator",
     "homepageUrl": "https://cryptomator.org",
     "license": "GPL-3.0",
-    "stars": 16684,
+    "stars": 16689,
     "forks": 1497,
-    "lastPushedAt": "2026-12-09T16:06:29Z",
+    "lastPushedAt": "2026-12-10T14:50:22Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -3982,7 +3982,7 @@
       "https://github.com/cryptomator/cryptomator",
       "https://github.com/cryptomator/cryptomator#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "rustdesk/rustdesk",
@@ -4106,9 +4106,9 @@
     "name": "rustdesk",
     "githubUrl": "https://github.com/rustdesk/rustdesk",
     "license": "AGPL-3.0",
-    "stars": 134359,
-    "forks": 22040,
-    "lastPushedAt": "2026-12-10T07:17:18Z",
+    "stars": 134590,
+    "forks": 22107,
+    "lastPushedAt": "2026-12-11T09:11:26Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 1,
     "trendScore": 120,
@@ -4116,7 +4116,7 @@
       "https://github.com/rustdesk/rustdesk",
       "https://rustdesk.com/docs/en/client/"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "mullvad/mullvadvpn-app",
@@ -4240,9 +4240,9 @@
     "githubUrl": "https://github.com/mullvad/mullvadvpn-app",
     "homepageUrl": "https://mullvad.net/",
     "license": "GPL-3.0",
-    "stars": 7855,
-    "forks": 581,
-    "lastPushedAt": "2026-12-10T07:28:24Z",
+    "stars": 7864,
+    "forks": 585,
+    "lastPushedAt": "2026-12-11T08:47:20Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -4250,7 +4250,7 @@
       "https://github.com/mullvad/mullvadvpn-app",
       "https://github.com/mullvad/mullvadvpn-app#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "qbittorrent/qBittorrent",
@@ -4374,8 +4374,8 @@
     "githubUrl": "https://github.com/qbittorrent/qBittorrent",
     "homepageUrl": "https://www.qbittorrent.org",
     "license": "NOASSERTION",
-    "stars": 42342,
-    "forks": 5051,
+    "stars": 42363,
+    "forks": 5054,
     "lastPushedAt": "2026-12-10T05:37:36Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -4384,7 +4384,7 @@
       "https://github.com/qbittorrent/qBittorrent",
       "https://github.com/qbittorrent/qBittorrent#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "transmission/transmission",
@@ -4508,8 +4508,8 @@
     "githubUrl": "https://github.com/transmission/transmission",
     "homepageUrl": "https://transmissionbt.com",
     "license": "NOASSERTION",
-    "stars": 15536,
-    "forks": 1514,
+    "stars": 15541,
+    "forks": 1517,
     "lastPushedAt": "2026-12-08T02:57:35Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -4518,7 +4518,7 @@
       "https://github.com/transmission/transmission",
       "https://github.com/transmission/transmission#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "agalwood/Motrix",
@@ -4642,9 +4642,9 @@
     "githubUrl": "https://github.com/agalwood/Motrix",
     "homepageUrl": "https://motrix.app",
     "license": "NOASSERTION",
-    "stars": 59407,
-    "forks": 5213,
-    "lastPushedAt": "2026-12-08T16:29:31Z",
+    "stars": 59454,
+    "forks": 5216,
+    "lastPushedAt": "2026-12-11T08:23:35Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -4652,7 +4652,7 @@
       "https://github.com/agalwood/Motrix",
       "https://github.com/agalwood/Motrix#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "Eugeny/tabby",
@@ -4776,9 +4776,9 @@
     "githubUrl": "https://github.com/Eugeny/tabby",
     "homepageUrl": "https://tabby.sh",
     "license": "MIT",
-    "stars": 75795,
-    "forks": 4378,
-    "lastPushedAt": "2026-12-10T04:02:36Z",
+    "stars": 75812,
+    "forks": 4384,
+    "lastPushedAt": "2026-12-11T04:02:10Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -4786,7 +4786,7 @@
       "https://github.com/Eugeny/tabby",
       "https://github.com/Eugeny/tabby#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "wezterm/wezterm",
@@ -4910,9 +4910,9 @@
     "githubUrl": "https://github.com/wezterm/wezterm",
     "homepageUrl": "https://wezterm.org/",
     "license": "NOASSERTION",
-    "stars": 29887,
-    "forks": 1970,
-    "lastPushedAt": "2026-12-09T04:16:30Z",
+    "stars": 29900,
+    "forks": 1979,
+    "lastPushedAt": "2026-12-10T08:12:11Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -4920,7 +4920,7 @@
       "https://github.com/wezterm/wezterm",
       "https://github.com/wez/wezterm#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "alacritty/alacritty",
@@ -5044,9 +5044,9 @@
     "githubUrl": "https://github.com/alacritty/alacritty",
     "homepageUrl": "https://alacritty.org",
     "license": "Apache-2.0",
-    "stars": 66568,
-    "forks": 3726,
-    "lastPushedAt": "2026-12-06T22:37:46Z",
+    "stars": 66577,
+    "forks": 3729,
+    "lastPushedAt": "2026-12-10T19:02:47Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -5054,7 +5054,7 @@
       "https://github.com/alacritty/alacritty",
       "https://github.com/alacritty/alacritty#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "desktop/desktop",
@@ -5156,9 +5156,9 @@
     "githubUrl": "https://github.com/desktop/desktop",
     "homepageUrl": "https://github.com/apps/desktop",
     "license": "MIT",
-    "stars": 22204,
-    "forks": 10773,
-    "lastPushedAt": "2026-12-09T20:48:50Z",
+    "stars": 22209,
+    "forks": 10775,
+    "lastPushedAt": "2026-12-11T09:00:59Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -5166,7 +5166,7 @@
       "https://github.com/desktop/desktop",
       "https://github.com/desktop/desktop#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "jesseduffield/lazygit",
@@ -5302,9 +5302,9 @@
     "name": "lazygit",
     "githubUrl": "https://github.com/jesseduffield/lazygit",
     "license": "MIT",
-    "stars": 84441,
-    "forks": 3258,
-    "lastPushedAt": "2026-12-09T18:23:33Z",
+    "stars": 84448,
+    "forks": 3261,
+    "lastPushedAt": "2026-12-10T18:39:51Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -5312,7 +5312,7 @@
       "https://github.com/jesseduffield/lazygit",
       "https://github.com/jesseduffield/lazygit#installation"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "ventoy/Ventoy",
@@ -5414,8 +5414,8 @@
     "githubUrl": "https://github.com/ventoy/Ventoy",
     "homepageUrl": "https://www.ventoy.net",
     "license": "GPL-3.0",
-    "stars": 81635,
-    "forks": 5116,
+    "stars": 81758,
+    "forks": 5124,
     "lastPushedAt": "2026-12-07T10:07:55Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -5424,7 +5424,7 @@
       "https://github.com/ventoy/Ventoy",
       "https://github.com/ventoy/Ventoy#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "balena-io/etcher",
@@ -5548,8 +5548,8 @@
     "githubUrl": "https://github.com/balena-io/etcher",
     "homepageUrl": "https://etcher.io/",
     "license": "Apache-2.0",
-    "stars": 34844,
-    "forks": 2452,
+    "stars": 34859,
+    "forks": 2454,
     "lastPushedAt": "2026-12-07T13:47:38Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -5558,7 +5558,7 @@
       "https://github.com/balena-io/etcher",
       "https://github.com/balena-io/etcher#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "pbatard/rufus",
@@ -5638,8 +5638,8 @@
     "githubUrl": "https://github.com/pbatard/rufus",
     "homepageUrl": "https://rufus.ie",
     "license": "GPL-3.0",
-    "stars": 38644,
-    "forks": 3220,
+    "stars": 38651,
+    "forks": 3223,
     "lastPushedAt": "2026-12-08T13:54:33Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -5648,7 +5648,7 @@
       "https://github.com/pbatard/rufus",
       "https://github.com/pbatard/rufus#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "ip7z/7zip",
@@ -5771,8 +5771,8 @@
     "owner": "ip7z",
     "name": "7zip",
     "githubUrl": "https://github.com/ip7z/7zip",
-    "stars": 4767,
-    "forks": 540,
+    "stars": 4776,
+    "forks": 539,
     "lastPushedAt": "2026-11-07T11:22:53Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -5781,7 +5781,7 @@
       "https://github.com/ip7z/7zip",
       "https://www.7-zip.org/download.html"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "peazip/PeaZip",
@@ -5883,9 +5883,9 @@
     "githubUrl": "https://github.com/peazip/PeaZip",
     "homepageUrl": "https://peazip.github.io",
     "license": "LGPL-3.0",
-    "stars": 8271,
-    "forks": 436,
-    "lastPushedAt": "2026-12-07T08:45:48Z",
+    "stars": 8273,
+    "forks": 437,
+    "lastPushedAt": "2026-12-10T11:34:30Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -5893,7 +5893,7 @@
       "https://github.com/peazip/PeaZip",
       "https://github.com/peazip/PeaZip#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "ONLYOFFICE/DesktopEditors",
@@ -6017,8 +6017,8 @@
     "githubUrl": "https://github.com/ONLYOFFICE/DesktopEditors",
     "homepageUrl": "https://www.onlyoffice.com",
     "license": "AGPL-3.0",
-    "stars": 5904,
-    "forks": 595,
+    "stars": 5912,
+    "forks": 596,
     "lastPushedAt": "2026-11-13T11:50:06Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -6027,7 +6027,7 @@
       "https://github.com/ONLYOFFICE/DesktopEditors",
       "https://github.com/ONLYOFFICE/DesktopEditors#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "jgraph/drawio-desktop",
@@ -6151,17 +6151,17 @@
     "githubUrl": "https://github.com/jgraph/drawio-desktop",
     "homepageUrl": "https://www.diagrams.net",
     "license": "GPL-3.0",
-    "stars": 64363,
-    "forks": 5819,
+    "stars": 64381,
+    "forks": 5820,
     "lastPushedAt": "2026-12-03T08:36:01Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
-    "trendScore": 20,
+    "trendScore": 8,
     "sourceUrls": [
       "https://github.com/jgraph/drawio-desktop",
       "https://github.com/jgraph/drawio-desktop#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "godotengine/godot",
@@ -6285,17 +6285,17 @@
     "githubUrl": "https://github.com/godotengine/godot",
     "homepageUrl": "https://godotengine.org",
     "license": "MIT",
-    "stars": 121862,
-    "forks": 27865,
-    "lastPushedAt": "2026-12-09T19:04:31Z",
+    "stars": 121920,
+    "forks": 27879,
+    "lastPushedAt": "2026-12-10T23:43:29Z",
     "maintenanceStatus": "active",
-    "dailyStarGrowth": 1,
-    "trendScore": 120,
+    "dailyStarGrowth": 0,
+    "trendScore": 20,
     "sourceUrls": [
       "https://github.com/godotengine/godot",
       "https://github.com/godotengine/godot#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "LMMS/lmms",
@@ -6419,7 +6419,7 @@
     "githubUrl": "https://github.com/LMMS/lmms",
     "homepageUrl": "https://lmms.io",
     "license": "GPL-2.0",
-    "stars": 10808,
+    "stars": 10811,
     "forks": 1355,
     "lastPushedAt": "2026-12-06T20:34:51Z",
     "maintenanceStatus": "active",
@@ -6429,7 +6429,7 @@
       "https://github.com/LMMS/lmms",
       "https://github.com/LMMS/lmms#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "musescore/MuseScore",
@@ -6553,9 +6553,9 @@
     "githubUrl": "https://github.com/musescore/MuseScore",
     "homepageUrl": "https://musescore.org",
     "license": "NOASSERTION",
-    "stars": 15571,
-    "forks": 3488,
-    "lastPushedAt": "2026-12-10T07:18:11Z",
+    "stars": 15581,
+    "forks": 3489,
+    "lastPushedAt": "2026-12-11T09:09:11Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -6563,7 +6563,7 @@
       "https://github.com/musescore/MuseScore",
       "https://github.com/musescore/MuseScore#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "xbmc/xbmc",
@@ -6687,9 +6687,9 @@
     "githubUrl": "https://github.com/xbmc/xbmc",
     "homepageUrl": "https://kodi.tv/",
     "license": "GPL-2.0",
-    "stars": 21606,
-    "forks": 6730,
-    "lastPushedAt": "2026-12-10T07:12:42Z",
+    "stars": 21608,
+    "forks": 6734,
+    "lastPushedAt": "2026-12-11T08:28:52Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -6697,7 +6697,7 @@
       "https://github.com/xbmc/xbmc",
       "https://github.com/xbmc/xbmc#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "videolan/vlc",
@@ -6821,9 +6821,9 @@
     "githubUrl": "https://github.com/videolan/vlc",
     "homepageUrl": "http://www.videolan.org/vlc",
     "license": "GPL-2.0",
-    "stars": 20765,
-    "forks": 6503,
-    "lastPushedAt": "2026-12-10T07:33:07Z",
+    "stars": 20778,
+    "forks": 6508,
+    "lastPushedAt": "2026-12-10T21:53:57Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -6831,7 +6831,7 @@
       "https://github.com/videolan/vlc",
       "https://github.com/videolan/vlc#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "OpenShot/openshot-qt",
@@ -6955,8 +6955,8 @@
     "githubUrl": "https://github.com/OpenShot/openshot-qt",
     "homepageUrl": "http://www.openshot.org",
     "license": "NOASSERTION",
-    "stars": 6918,
-    "forks": 873,
+    "stars": 6924,
+    "forks": 874,
     "lastPushedAt": "2026-12-10T06:42:39Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -6965,7 +6965,7 @@
       "https://github.com/OpenShot/openshot-qt",
       "https://github.com/OpenShot/openshot-qt#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "darktable-org/darktable",
@@ -7089,9 +7089,9 @@
     "githubUrl": "https://github.com/darktable-org/darktable",
     "homepageUrl": "https://www.darktable.org",
     "license": "GPL-3.0",
-    "stars": 13594,
-    "forks": 1547,
-    "lastPushedAt": "2026-12-10T00:44:40Z",
+    "stars": 13606,
+    "forks": 1549,
+    "lastPushedAt": "2026-12-11T07:26:30Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -7099,7 +7099,7 @@
       "https://github.com/darktable-org/darktable",
       "https://github.com/darktable-org/darktable#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "iterate-ch/cyberduck",
@@ -7201,9 +7201,9 @@
     "githubUrl": "https://github.com/iterate-ch/cyberduck",
     "homepageUrl": "https://cyberduck.io",
     "license": "GPL-3.0",
-    "stars": 4952,
+    "stars": 4953,
     "forks": 400,
-    "lastPushedAt": "2026-12-10T07:32:51Z",
+    "lastPushedAt": "2026-12-11T09:02:28Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -7211,7 +7211,7 @@
       "https://github.com/iterate-ch/cyberduck",
       "https://github.com/iterate-ch/cyberduck#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "neovim/neovim",
@@ -7335,9 +7335,9 @@
     "githubUrl": "https://github.com/neovim/neovim",
     "homepageUrl": "https://neovim.io",
     "license": "NOASSERTION",
-    "stars": 104364,
-    "forks": 7348,
-    "lastPushedAt": "2026-12-10T05:20:58Z",
+    "stars": 104376,
+    "forks": 7350,
+    "lastPushedAt": "2026-12-11T05:21:05Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -7345,7 +7345,7 @@
       "https://github.com/neovim/neovim",
       "https://github.com/neovim/neovim#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "gitextensions/gitextensions",
@@ -7425,8 +7425,8 @@
     "githubUrl": "https://github.com/gitextensions/gitextensions",
     "homepageUrl": "https://gitextensions.github.io/",
     "license": "NOASSERTION",
-    "stars": 8652,
-    "forks": 2238,
+    "stars": 8654,
+    "forks": 2239,
     "lastPushedAt": "2026-12-09T00:59:01Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -7435,7 +7435,7 @@
       "https://github.com/gitextensions/gitextensions",
       "https://github.com/gitextensions/gitextensions#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "WinMerge/winmerge",
@@ -7515,7 +7515,7 @@
     "githubUrl": "https://github.com/WinMerge/winmerge",
     "homepageUrl": "https://winmerge.org/",
     "license": "GPL-2.0",
-    "stars": 9467,
+    "stars": 9475,
     "forks": 1046,
     "lastPushedAt": "2026-12-10T00:00:29Z",
     "maintenanceStatus": "active",
@@ -7525,7 +7525,7 @@
       "https://github.com/WinMerge/winmerge",
       "https://github.com/WinMerge/winmerge#readme"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "farion1231/cc-switch",
@@ -7671,17 +7671,17 @@
     "githubUrl": "https://github.com/farion1231/cc-switch",
     "homepageUrl": "https://ccswitch.io",
     "license": "MIT",
-    "stars": 160244,
-    "forks": 10432,
-    "lastPushedAt": "2026-12-10T07:19:27Z",
+    "stars": 160462,
+    "forks": 10445,
+    "lastPushedAt": "2026-12-11T03:42:19Z",
     "maintenanceStatus": "active",
-    "dailyStarGrowth": 0,
-    "trendScore": 20,
+    "dailyStarGrowth": 1,
+    "trendScore": 120,
     "sourceUrls": [
       "https://github.com/farion1231/cc-switch",
       "https://ccswitch.io"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "usememos/memos",
@@ -7845,9 +7845,9 @@
     "githubUrl": "https://github.com/usememos/memos",
     "homepageUrl": "https://usememos.com",
     "license": "MIT",
-    "stars": 64997,
-    "forks": 5051,
-    "lastPushedAt": "2026-12-10T00:07:02Z",
+    "stars": 65025,
+    "forks": 5056,
+    "lastPushedAt": "2026-12-11T01:23:14Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -7855,7 +7855,7 @@
       "https://github.com/usememos/memos",
       "https://usememos.com/docs"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "HKUDS/nanobot",
@@ -8015,9 +8015,9 @@
     "githubUrl": "https://github.com/HKUDS/nanobot",
     "homepageUrl": "https://nanobot.wiki",
     "license": "MIT",
-    "stars": 50661,
-    "forks": 8818,
-    "lastPushedAt": "2026-12-10T06:34:48Z",
+    "stars": 50689,
+    "forks": 8820,
+    "lastPushedAt": "2026-12-11T09:06:13Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -8025,7 +8025,7 @@
       "https://github.com/HKUDS/nanobot",
       "https://nanobot.wiki/docs/latest/getting-started/nanobot-overview"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "rtk-ai/rtk",
@@ -8176,9 +8176,9 @@
     "githubUrl": "https://github.com/rtk-ai/rtk",
     "homepageUrl": "https://www.rtk-ai.app",
     "license": "Apache-2.0",
-    "stars": 89339,
-    "forks": 5787,
-    "lastPushedAt": "2026-12-09T20:31:50Z",
+    "stars": 89479,
+    "forks": 5794,
+    "lastPushedAt": "2026-12-10T12:46:08Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -8186,7 +8186,7 @@
       "https://github.com/rtk-ai/rtk",
       "https://www.rtk-ai.app/guide"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "siyuan-note/siyuan",
@@ -8336,9 +8336,9 @@
     "githubUrl": "https://github.com/siyuan-note/siyuan",
     "homepageUrl": "https://b3log.org/siyuan",
     "license": "AGPL-3.0",
-    "stars": 47629,
+    "stars": 47647,
     "forks": 3153,
-    "lastPushedAt": "2026-12-10T06:41:31Z",
+    "lastPushedAt": "2026-12-11T08:16:44Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -8346,7 +8346,7 @@
       "https://github.com/siyuan-note/siyuan",
       "https://siyuan-en.b3log.org/"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "logseq/logseq",
@@ -8504,9 +8504,9 @@
     "githubUrl": "https://github.com/logseq/logseq",
     "homepageUrl": "https://logseq.com",
     "license": "AGPL-3.0",
-    "stars": 45842,
+    "stars": 45855,
     "forks": 2901,
-    "lastPushedAt": "2026-12-10T07:36:56Z",
+    "lastPushedAt": "2026-12-11T09:09:56Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -8514,7 +8514,7 @@
       "https://github.com/logseq/logseq",
       "https://docs.logseq.com/"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "coollabsio/coolify",
@@ -8627,8 +8627,8 @@
     "githubUrl": "https://github.com/coollabsio/coolify",
     "homepageUrl": "https://coolify.io",
     "license": "Apache-2.0",
-    "stars": 68122,
-    "forks": 6267,
+    "stars": 68164,
+    "forks": 6271,
     "lastPushedAt": "2026-12-09T23:07:55Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -8637,7 +8637,7 @@
       "https://github.com/coollabsio/coolify",
       "https://coolify.io/docs"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "go-gitea/gitea",
@@ -8838,9 +8838,9 @@
     "githubUrl": "https://github.com/go-gitea/gitea",
     "homepageUrl": "https://gitea.com",
     "license": "MIT",
-    "stars": 59566,
-    "forks": 7497,
-    "lastPushedAt": "2026-12-10T00:38:19Z",
+    "stars": 59584,
+    "forks": 7494,
+    "lastPushedAt": "2026-12-11T08:02:48Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -8848,7 +8848,7 @@
       "https://github.com/go-gitea/gitea",
       "https://docs.gitea.com/"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "appwrite/appwrite",
@@ -9016,9 +9016,9 @@
     "githubUrl": "https://github.com/appwrite/appwrite",
     "homepageUrl": "https://appwrite.io",
     "license": "BSD-3-Clause",
-    "stars": 58902,
-    "forks": 5920,
-    "lastPushedAt": "2026-12-10T07:35:42Z",
+    "stars": 58920,
+    "forks": 5915,
+    "lastPushedAt": "2026-12-11T09:08:46Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -9026,7 +9026,7 @@
       "https://github.com/appwrite/appwrite",
       "https://appwrite.io"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "schollz/croc",
@@ -9200,9 +9200,9 @@
     "githubUrl": "https://github.com/schollz/croc",
     "homepageUrl": "https://getcroc.com",
     "license": "MIT",
-    "stars": 41142,
+    "stars": 41148,
     "forks": 1676,
-    "lastPushedAt": "2026-12-08T17:28:15Z",
+    "lastPushedAt": "2026-12-10T23:31:29Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -9210,7 +9210,7 @@
       "https://github.com/schollz/croc",
       "https://getcroc.com"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "TriliumNext/Trilium",
@@ -9350,9 +9350,9 @@
     "githubUrl": "https://github.com/TriliumNext/Trilium",
     "homepageUrl": "https://triliumnotes.org",
     "license": "AGPL-3.0",
-    "stars": 39404,
-    "forks": 2669,
-    "lastPushedAt": "2026-12-09T22:43:21Z",
+    "stars": 39412,
+    "forks": 2671,
+    "lastPushedAt": "2026-12-11T07:07:26Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -9360,7 +9360,7 @@
       "https://github.com/TriliumNext/Trilium",
       "https://docs.triliumnotes.org/"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "nextcloud/server",
@@ -9482,9 +9482,9 @@
     "githubUrl": "https://github.com/nextcloud/server",
     "homepageUrl": "https://nextcloud.com",
     "license": "AGPL-3.0",
-    "stars": 37776,
-    "forks": 5466,
-    "lastPushedAt": "2026-12-10T06:51:56Z",
+    "stars": 37789,
+    "forks": 5469,
+    "lastPushedAt": "2026-12-11T08:24:02Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -9492,7 +9492,7 @@
       "https://github.com/nextcloud/server",
       "https://nextcloud.com/install/#instructions-server"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "lissy93/dashy",
@@ -9672,8 +9672,8 @@
     "githubUrl": "https://github.com/lissy93/dashy",
     "homepageUrl": "https://dashy.to",
     "license": "MIT",
-    "stars": 27189,
-    "forks": 1987,
+    "stars": 27197,
+    "forks": 1991,
     "lastPushedAt": "2026-12-06T23:04:33Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -9682,7 +9682,7 @@
       "https://github.com/lissy93/dashy",
       "https://dashy.to/docs"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "ArchiveBox/ArchiveBox",
@@ -9858,9 +9858,9 @@
     "githubUrl": "https://github.com/ArchiveBox/ArchiveBox",
     "homepageUrl": "https://archivebox.io",
     "license": "MIT",
-    "stars": 29188,
-    "forks": 1649,
-    "lastPushedAt": "2026-12-10T05:21:48Z",
+    "stars": 29195,
+    "forks": 1650,
+    "lastPushedAt": "2026-12-11T06:08:05Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -9868,7 +9868,7 @@
       "https://github.com/ArchiveBox/ArchiveBox",
       "https://github.com/ArchiveBox/ArchiveBox/wiki"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "ayangweb/BongoCat",
@@ -10002,8 +10002,8 @@
     "githubUrl": "https://github.com/ayangweb/BongoCat",
     "homepageUrl": "https://github.com/ayangweb/Awesome-BongoCat",
     "license": "Apache-2.0",
-    "stars": 25148,
-    "forks": 1270,
+    "stars": 25162,
+    "forks": 1271,
     "lastPushedAt": "2026-10-28T00:13:07Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -10012,7 +10012,7 @@
       "https://github.com/ayangweb/BongoCat",
       "https://github.com/ayangweb/BongoCat"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "ActivityWatch/activitywatch",
@@ -10168,9 +10168,9 @@
     "githubUrl": "https://github.com/ActivityWatch/activitywatch",
     "homepageUrl": "https://activitywatch.net/",
     "license": "MPL-2.0",
-    "stars": 19994,
+    "stars": 20015,
     "forks": 1117,
-    "lastPushedAt": "2026-12-09T17:28:10Z",
+    "lastPushedAt": "2026-12-10T14:28:53Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -10178,7 +10178,7 @@
       "https://github.com/ActivityWatch/activitywatch",
       "https://docs.activitywatch.net"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "Flow-Launcher/Flow.Launcher",
@@ -10289,8 +10289,8 @@
     "githubUrl": "https://github.com/Flow-Launcher/Flow.Launcher",
     "homepageUrl": "https://flowlauncher.com",
     "license": "MIT",
-    "stars": 16234,
-    "forks": 704,
+    "stars": 16249,
+    "forks": 707,
     "lastPushedAt": "2026-12-09T21:03:22Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -10299,7 +10299,7 @@
       "https://github.com/Flow-Launcher/Flow.Launcher",
       "https://flowlauncher.com/docs"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "ToolJet/ToolJet",
@@ -10470,8 +10470,8 @@
     "homepageUrl": "https://tooljet.com",
     "license": "AGPL-3.0",
     "stars": 41379,
-    "forks": 5532,
-    "lastPushedAt": "2026-12-10T07:00:19Z",
+    "forks": 5531,
+    "lastPushedAt": "2026-12-11T08:52:52Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -10479,7 +10479,7 @@
       "https://github.com/ToolJet/ToolJet",
       "https://docs.tooljet.com"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "nexu-io/open-design",
@@ -10593,17 +10593,17 @@
     "githubUrl": "https://github.com/nexu-io/open-design",
     "homepageUrl": "https://open-design.ai",
     "license": "Apache-2.0",
-    "stars": 111746,
-    "forks": 12573,
-    "lastPushedAt": "2026-12-10T05:42:08Z",
+    "stars": 111896,
+    "forks": 12585,
+    "lastPushedAt": "2026-12-11T06:14:16Z",
     "maintenanceStatus": "active",
-    "dailyStarGrowth": 2,
-    "trendScore": 220,
+    "dailyStarGrowth": 0,
+    "trendScore": 20,
     "sourceUrls": [
       "https://github.com/nexu-io/open-design",
       "https://open-design.ai/"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "dgtlmoon/changedetection.io",
@@ -10783,9 +10783,9 @@
     "githubUrl": "https://github.com/dgtlmoon/changedetection.io",
     "homepageUrl": "https://changedetection.io",
     "license": "Apache-2.0",
-    "stars": 36310,
-    "forks": 2320,
-    "lastPushedAt": "2026-12-07T03:27:24Z",
+    "stars": 36328,
+    "forks": 2322,
+    "lastPushedAt": "2026-12-11T00:59:42Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -10793,7 +10793,7 @@
       "https://github.com/dgtlmoon/changedetection.io",
       "https://changedetection.io"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "NandhaKishorM/laya",
@@ -10886,8 +10886,8 @@
     "githubUrl": "https://github.com/NandhaKishorM/laya",
     "homepageUrl": "https://huggingface.co/convaiinnovations/laya",
     "license": "Apache-2.0",
-    "stars": 36278,
-    "forks": 3242,
+    "stars": 36301,
+    "forks": 3248,
     "lastPushedAt": "2026-12-09T20:44:28Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -10896,7 +10896,7 @@
       "https://github.com/NandhaKishorM/laya",
       "https://huggingface.co/spaces/convaiinnovations/laya-demo"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "nukeop/nuclear",
@@ -11019,7 +11019,7 @@
     "githubUrl": "https://github.com/nukeop/nuclear",
     "homepageUrl": "https://nuclearplayer.com",
     "license": "AGPL-3.0",
-    "stars": 19135,
+    "stars": 19144,
     "forks": 1365,
     "lastPushedAt": "2026-12-09T20:58:54Z",
     "maintenanceStatus": "active",
@@ -11029,7 +11029,7 @@
       "https://github.com/nukeop/nuclear",
       "https://github.com/nukeop/nuclear"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "Wox-launcher/Wox",
@@ -11175,9 +11175,9 @@
     "githubUrl": "https://github.com/Wox-launcher/Wox",
     "homepageUrl": "https://woxlauncher.com",
     "license": "GPL-3.0",
-    "stars": 27769,
+    "stars": 27785,
     "forks": 2457,
-    "lastPushedAt": "2026-12-10T06:07:24Z",
+    "lastPushedAt": "2026-12-11T09:04:42Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -11185,7 +11185,7 @@
       "https://github.com/Wox-launcher/Wox",
       "https://www.woxlauncher.com/"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "DayuanJiang/next-ai-draw-io",
@@ -11378,9 +11378,9 @@
     "githubUrl": "https://github.com/DayuanJiang/next-ai-draw-io",
     "homepageUrl": "https://next-ai-drawio.jiang.jp/",
     "license": "Apache-2.0",
-    "stars": 37480,
-    "forks": 3864,
-    "lastPushedAt": "2026-12-09T23:07:36Z",
+    "stars": 37510,
+    "forks": 3866,
+    "lastPushedAt": "2026-12-11T00:49:02Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -11388,7 +11388,7 @@
       "https://github.com/DayuanJiang/next-ai-draw-io",
       "https://next-ai-drawio.jiang.jp/"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "9001/copyparty",
@@ -11559,7 +11559,7 @@
     "githubUrl": "https://github.com/9001/copyparty",
     "homepageUrl": "https://copyparty.eu/",
     "license": "MIT",
-    "stars": 47594,
+    "stars": 47600,
     "forks": 1951,
     "lastPushedAt": "2026-12-06T14:14:35Z",
     "maintenanceStatus": "active",
@@ -11569,7 +11569,7 @@
       "https://github.com/9001/copyparty",
       "https://github.com/9001/copyparty"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "unslothai/unsloth",
@@ -11699,9 +11699,9 @@
     "githubUrl": "https://github.com/unslothai/unsloth",
     "homepageUrl": "https://unsloth.ai",
     "license": "Apache-2.0",
-    "stars": 82997,
-    "forks": 7987,
-    "lastPushedAt": "2026-12-10T07:33:35Z",
+    "stars": 83238,
+    "forks": 8010,
+    "lastPushedAt": "2026-12-11T09:12:59Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -11709,7 +11709,7 @@
       "https://github.com/unslothai/unsloth",
       "https://unsloth.ai/docs"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "files-community/Files",
@@ -11792,9 +11792,9 @@
     "githubUrl": "https://github.com/files-community/Files",
     "homepageUrl": "https://files.community",
     "license": "MIT",
-    "stars": 47122,
-    "forks": 3078,
-    "lastPushedAt": "2026-12-10T07:10:59Z",
+    "stars": 47165,
+    "forks": 3077,
+    "lastPushedAt": "2026-12-10T21:18:43Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -11802,7 +11802,7 @@
       "https://github.com/files-community/Files",
       "https://files.community/"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "NanmiCoder/cc-haha",
@@ -11954,9 +11954,9 @@
     "githubUrl": "https://github.com/NanmiCoder/cc-haha",
     "homepageUrl": "https://cchaha.ai",
     "license": "NOASSERTION",
-    "stars": 15788,
-    "forks": 8617,
-    "lastPushedAt": "2026-12-10T05:51:12Z",
+    "stars": 15803,
+    "forks": 8619,
+    "lastPushedAt": "2026-12-11T09:11:40Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -11964,7 +11964,7 @@
       "https://github.com/NanmiCoder/cc-haha",
       "https://cchaha.ai"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "oblien/openship",
@@ -12129,9 +12129,9 @@
     "githubUrl": "https://github.com/oblien/openship",
     "homepageUrl": "https://openship.io",
     "license": "Apache-2.0",
-    "stars": 15526,
+    "stars": 15534,
     "forks": 1423,
-    "lastPushedAt": "2026-12-10T04:48:03Z",
+    "lastPushedAt": "2026-12-11T07:54:02Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -12139,7 +12139,7 @@
       "https://github.com/oblien/openship",
       "https://openship.io/docs"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "vnotex/vnote",
@@ -12292,9 +12292,9 @@
     "githubUrl": "https://github.com/vnotex/vnote",
     "homepageUrl": "https://docs.vnote.fun",
     "license": "LGPL-3.0",
-    "stars": 13094,
+    "stars": 13099,
     "forks": 1299,
-    "lastPushedAt": "2026-12-10T03:58:03Z",
+    "lastPushedAt": "2026-12-11T06:26:23Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -12302,7 +12302,7 @@
       "https://github.com/vnotex/vnote",
       "https://docs.vnote.fun"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "reactive-resume/reactive-resume",
@@ -12463,8 +12463,8 @@
     "githubUrl": "https://github.com/reactive-resume/reactive-resume",
     "homepageUrl": "https://rxresu.me",
     "license": "MIT",
-    "stars": 46524,
-    "forks": 5010,
+    "stars": 46547,
+    "forks": 5014,
     "lastPushedAt": "2026-12-07T21:09:41Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -12473,7 +12473,7 @@
       "https://github.com/reactive-resume/reactive-resume",
       "https://docs.rxresu.me"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "robbietilton/Compositor",
@@ -12574,8 +12574,8 @@
     "name": "Compositor",
     "githubUrl": "https://github.com/robbietilton/Compositor",
     "license": "MIT",
-    "stars": 19118,
-    "forks": 1899,
+    "stars": 19139,
+    "forks": 1902,
     "lastPushedAt": "2026-12-10T00:45:20Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
@@ -12584,7 +12584,7 @@
       "https://github.com/robbietilton/Compositor",
       "https://github.com/robbietilton/Compositor/releases/latest"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "storytold/lightcraft",
@@ -12749,9 +12749,9 @@
     "githubUrl": "https://github.com/storytold/lightcraft",
     "homepageUrl": "https://getartcraft.com/apps/lightcraft",
     "license": "Apache-2.0",
-    "stars": 16874,
-    "forks": 6318,
-    "lastPushedAt": "2026-12-10T06:43:14Z",
+    "stars": 16896,
+    "forks": 6321,
+    "lastPushedAt": "2026-12-11T09:10:57Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -12759,7 +12759,7 @@
       "https://github.com/storytold/lightcraft",
       "https://getartcraft.com/apps/lightcraft"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "yetone/magpie",
@@ -12919,17 +12919,17 @@
     "githubUrl": "https://github.com/yetone/magpie",
     "homepageUrl": "https://usemagpie.ai",
     "license": "MIT",
-    "stars": 47390,
-    "forks": 4425,
-    "lastPushedAt": "2026-12-10T07:34:12Z",
+    "stars": 47795,
+    "forks": 4470,
+    "lastPushedAt": "2026-12-11T08:30:39Z",
     "maintenanceStatus": "active",
-    "dailyStarGrowth": 0,
-    "trendScore": 20,
+    "dailyStarGrowth": 1,
+    "trendScore": 120,
     "sourceUrls": [
       "https://github.com/yetone/magpie",
       "https://usemagpie.ai/docs/start"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "YishenTu/claudian",
@@ -13086,9 +13086,9 @@
     "name": "claudian",
     "githubUrl": "https://github.com/YishenTu/claudian",
     "license": "MIT",
-    "stars": 16244,
+    "stars": 16253,
     "forks": 1135,
-    "lastPushedAt": "2026-12-10T03:11:38Z",
+    "lastPushedAt": "2026-12-11T07:40:52Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -13096,7 +13096,7 @@
       "https://github.com/YishenTu/claudian",
       "https://github.com/YishenTu/claudian"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "Niko1221/Strata",
@@ -13258,17 +13258,17 @@
     "name": "Strata",
     "githubUrl": "https://github.com/Niko1221/Strata",
     "license": "MIT",
-    "stars": 59213,
-    "forks": 6842,
+    "stars": 60164,
+    "forks": 6936,
     "lastPushedAt": "2026-12-10T04:19:13Z",
     "maintenanceStatus": "active",
-    "dailyStarGrowth": 0,
-    "trendScore": 20,
+    "dailyStarGrowth": 1,
+    "trendScore": 120,
     "sourceUrls": [
       "https://github.com/Niko1221/Strata",
       "https://github.com/Niko1221/Strata"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "cloudreve/cloudreve",
@@ -13401,9 +13401,9 @@
     "githubUrl": "https://github.com/cloudreve/cloudreve",
     "homepageUrl": "https://cloudreve.org",
     "license": "GPL-3.0",
-    "stars": 29069,
+    "stars": 29074,
     "forks": 3942,
-    "lastPushedAt": "2026-12-08T08:03:48Z",
+    "lastPushedAt": "2026-12-11T02:49:41Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -13411,7 +13411,7 @@
       "https://github.com/cloudreve/cloudreve",
       "https://docs.cloudreve.org"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "C4illin/ConvertX",
@@ -13604,7 +13604,7 @@
     "name": "ConvertX",
     "githubUrl": "https://github.com/C4illin/ConvertX",
     "license": "AGPL-3.0",
-    "stars": 19845,
+    "stars": 19849,
     "forks": 1150,
     "lastPushedAt": "2026-12-08T14:08:33Z",
     "maintenanceStatus": "active",
@@ -13614,7 +13614,7 @@
       "https://github.com/C4illin/ConvertX",
       "https://github.com/C4illin/ConvertX"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   },
   {
     "id": "rowboatlabs/rowboat",
@@ -13760,9 +13760,9 @@
     "githubUrl": "https://github.com/rowboatlabs/rowboat",
     "homepageUrl": "https://www.rowboatlabs.com",
     "license": "Apache-2.0",
-    "stars": 18362,
-    "forks": 1848,
-    "lastPushedAt": "2026-12-10T07:32:59Z",
+    "stars": 18365,
+    "forks": 1849,
+    "lastPushedAt": "2026-12-11T09:09:25Z",
     "maintenanceStatus": "active",
     "dailyStarGrowth": 0,
     "trendScore": 20,
@@ -13770,6 +13770,6 @@
       "https://github.com/rowboatlabs/rowboat",
       "https://www.rowboatlabs.com/"
     ],
-    "collectedAt": "2026-12-10T07:36:49.524Z"
+    "collectedAt": "2026-12-11T09:13:35.940Z"
   }
 ]
