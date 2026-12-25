@@ -750,9 +750,9 @@
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "LibreChat-AI/LibreChat": {
-    "readmeHash": "7babaf14c061e7514db36e2893e34ec7c618519dce8d78cb57341e29afeb002b",
+    "readmeHash": "ff9aec6c39e6663f31205bcc047738b813ed3bbc65fc0d0aac8a3569c4252b74",
     "status": "rejected",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-25",
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "l0ng-ai/openidea": {
@@ -762,9 +762,9 @@
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "ersinkoc/phonebox": {
-    "readmeHash": "18f47dd6f8d4db623ae705b25fce915b090df35d2eb6db213b385f695b7db8ac",
+    "readmeHash": "16dbc863adf1d93c3d0b89be3d2a5e2ec1e4e92187542501dc0fe2a35b744dd5",
     "status": "rejected",
-    "checkedAt": "2026-12-22",
+    "checkedAt": "2026-12-25",
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "mlflow/mlflow": {
@@ -804,9 +804,9 @@
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "walidboulanouar/freefall": {
-    "readmeHash": "938f85d794b102e08340469420efc528e1c661ba81e5f0f9639b93d355dbf296",
+    "readmeHash": "a504659b59c6e735a737fbe98e6166f9903b37668d94822b77a3114907b958dc",
     "status": "rejected",
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-25",
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "espanso/espanso": {
@@ -822,9 +822,9 @@
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "tiann/iDroid": {
-    "readmeHash": "48f9bab4594835e3b504f88a8a194ea2052013c4c9551f6924566bd23a9c2e4e",
+    "readmeHash": "0955d714882531232146e125ef460f8b19413926621ad8602aa9eba242e3bc58",
     "status": "rejected",
-    "checkedAt": "2026-12-23",
+    "checkedAt": "2026-12-25",
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "anthropics/rattle": {
@@ -834,9 +834,9 @@
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "gelenmedya/rustyfiles": {
-    "readmeHash": "5519e76a16deeb33dbab1c875e348423710314a435899536511743f4badd942f",
+    "readmeHash": "f4d296f2c22897687a33dce4964da0232ebb99bbd66e57ff969c48d35340b811",
     "status": "rejected",
-    "checkedAt": "2026-12-22",
+    "checkedAt": "2026-12-25",
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "ZhuLinsen/daily_stock_analysis": {
