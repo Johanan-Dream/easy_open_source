@@ -66,9 +66,9 @@
     "reason": "Coolify는 Vercel, Heroku, Netlify와 같은 서비스의 오픈소스 대안으로, 사용자가 직접 서버에 설치하여 웹 애플리케이션, 데이터베이스 및 다양한 서비스를 배포하고 관리할 수 있는 완성된 플랫폼입니다. 웹 기반 대시보드를 통해 비개발자도 배포된 서비스를 관리할 수 있으며, 개발자 및 협업 직군에게 유용한 도구입니다."
   },
   "ClickHouse/ClickHouse": {
-    "readmeHash": "d8880800f0c5024bb529e09df0eba7d8d32d8deae0c38618772cf7a04ae7e84d",
+    "readmeHash": "7f15a1c6d6800343a266f2e1016d5fb04aee756f139bd367c66c8d76858c418a",
     "status": "rejected",
-    "checkedAt": "2026-11-08",
+    "checkedAt": "2027-01-01",
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "ayghri/i-have-adhd": {
@@ -258,9 +258,9 @@
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "karakeep-app/karakeep": {
-    "readmeHash": "15dda8cd6526e5a908011ab531be0cd77bb38d1f231394757866fa9cbccd3cf8",
+    "readmeHash": "fae7b870e91b66acc169c507135732aa431149908167ab662f63811818d918eb",
     "status": "rejected",
-    "checkedAt": "2026-12-06",
+    "checkedAt": "2027-01-01",
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "reactive-resume/reactive-resume": {
@@ -624,9 +624,9 @@
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "milind-soni/OpenMausBot": {
-    "readmeHash": "67404606970c1c0d191a99af524a65c8b1b297ac1726c6558e8b87f13c232f37",
+    "readmeHash": "66ddc82b22dc060ff5b982d8b830f319721e86fd78eda989fad132d8ace1b8df",
     "status": "rejected",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2027-01-01",
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "ccch1mneyyy/dsh-Go": {
@@ -822,9 +822,9 @@
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "tiann/iDroid": {
-    "readmeHash": "36ad53dcf777136b27e4ea0a3fa6ecaaec46b3bec42c12164ece07f3e2ea6a91",
+    "readmeHash": "eb88179cdf12a85d2c85ce3d76bb6e3d42d767b85636654d4eab61c323648331",
     "status": "rejected",
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-01",
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "anthropics/rattle": {
@@ -864,9 +864,9 @@
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "anomalyco/blood": {
-    "readmeHash": "e3468efba93a084052c12b2d3e1bb80f3d6568df05c46ac003e3a8310b68d3f0",
+    "readmeHash": "596a4d7b228341cefa5de6342297c3a4a9a0afca75a4c20c5714db5dc15df2dd",
     "status": "rejected",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2027-01-01",
     "reason": "Error: Gemini API 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \""
   },
   "fursonek/smooth": {
